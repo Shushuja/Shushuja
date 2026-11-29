@@ -41,3 +41,18 @@
 <p align="center">
 <img width="" height="" alt="gif-color-changed(4)" src="https://github.com/user-attachments/assets/268564ec-baa7-498a-9bba-600e1e5e58a9" />
 </p>
+<br>
+
+<details>
+
+  <summary><strong>  $\color{231a51}{\texttt{dni}}$ </strong></summary> 
+
+  <br>
+
+<a > ➳ ᴘᴇᴏᴘʟᴇ (ɴᴏᴛ ᴍʏ ꜰʀɪᴇɴᴅs) ᴡʜᴏ ᴍᴀᴋᴇ ɴᴀsᴛʏ/ʟᴇᴡᴅ ᴊᴏᴋᴇs ᴡɪᴛʜ ᴍᴇ;
+<br>➳ ʀᴀᴄɪsᴛs
+<br>➳ ʜᴏᴍᴏʜᴏʙᴇs
+<br>➳ sᴇxɪsᴛs
+<br>➳ ʏᴜᴍᴇsʜɪᴘᴘᴇʀs </a>
+
+</details>
