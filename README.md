@@ -3,5 +3,5 @@
 <p align="center">
 <img  alt="IMG_3807" src="https://github.com/user-attachments/assets/d79f5710-6155-4696-a000-0035f0e1a70e" width="250" align="left"/>
 </p>
-<img alt="fffff" src="https://github.com/user-attachments/assets/b1aaa36f-2b54-489e-b0f1-457086878c3d"  width="600" align="right"/>
+<img alt="fffff" src="https://github.com/user-attachments/assets/b1aaa36f-2b54-489e-b0f1-457086878c3d"  width="550" align="right"/>
 </p>
