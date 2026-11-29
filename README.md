@@ -1,15 +1,34 @@
 <p align="center"> <img width="1200" height="503" alt="IMG_3806" src="https://github.com/user-attachments/assets/f0922c2f-a850-497e-b64e-7f281d93ea1e" />
 
-<table align="center">
-  <tr>
-    <td>
+
 <img  alt="IMG_3807" src="https://github.com/user-attachments/assets/d79f5710-6155-4696-a000-0035f0e1a70e" width="200" align="left"/>
- </td>
-  <td  text-align: left;">
 <p align="left">
 <img alt="fffff" src="https://github.com/user-attachments/assets/b1aaa36f-2b54-489e-b0f1-457086878c3d"  width="550" align="right"/>
 </p>
- </td>
+<br>
+<br>
+<br>
+
+<table align="left">
+  <tr>
+    <th>  
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=25&pause=1000&color=231A51&center=true&width=375&lines=%E1%B4%80%CA%99%E1%B4%8F%E1%B4%9C%E1%B4%9B+%E1%B4%8D%E1%B4%87" alt="Typing SVG" /></a>
+<br> ┈───╼⊳⊰ 𖤍 ⊱⊲╾───┈┈
+<br>
+<br> ᴇɴɢ/ʀᴜs⠀⠀•⠀⠀ɪsᴛᴘ⠀⠀•⠀⠀19
+<br>
+<br> ┈───╼⊳⊰ 𖤍 ⊱⊲╾───┈┈
+<br>
+<br> ɪ ᴅᴏɴ’ᴛ ᴛᴀʟᴋ ᴍᴜᴄʜ ◎
+<br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴀꜰᴋ ᴀʟᴍᴏsᴛ ᴀʟʟ ᴛʜᴇ ᴛɪᴍᴇ.}}$  
+<br>ᴡ2ɪ ɪꜰ ɪ ᴅᴏɴ'ᴛ ᴀɴsᴡᴇʀ
+<br>ᴏᴜᴛʟᴀsᴛ ᴛʀɪᴀʟs/ᴍᴀʀᴠᴇʟ ʀɪᴠᴀʟs
+<br>
+<br> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=17&pause=1000&color=231A51&center=true&width=375&lines=+16%2B" alt="Typing SVG" /></a>
+</th>
   </tr>
 </table>
 
+<p align="right">
+<img  alt="IMG_3813" src="https://github.com/user-attachments/assets/49d768fd-bff8-49ab-9bc8-69400a0c0ff0" align="right" width="400"/>
+</p>
