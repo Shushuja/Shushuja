@@ -56,3 +56,34 @@
 <br>➳ ʏᴜᴍᴇsʜɪᴘᴘᴇʀs </a>
 
 </details>
+
+<details>
+
+  <summary><strong>  $\color{231a51}{\texttt{fandoms}}$ </strong></summary>
+  ➳ ʀᴇᴅ ᴅᴇᴀᴅ ʀᴇᴅᴇᴍᴘᴛɪᴏɴ 
+<br>➳ ᴏᴜᴛʟᴀsᴛ
+<br>➳ ᴍᴀʀᴠᴇʟ ᴄᴏᴍɪᴄs / ᴍᴄᴜ
+<br>➳ ᴅᴄ
+<br>➳ ᴛʜᴇ ᴡᴀʟᴋɪɴɢ ᴅᴇᴀᴅ
+<br>➳ ꜰᴀʟʟᴏᴜᴛ 
+<br>➳ ʀᴇsɪᴅᴇɴᴛ ᴇᴠɪʟ
+<br>➳ ᴍᴇᴛᴀʟ ɢᴇᴀʀ sᴏʟɪᴅ / ʀɪsɪɴɢ
+<br>➳ ᴅɪsᴄᴏ ᴇʟʏsɪᴜᴍ
+<br>➳ ᴄʏʙᴇʀᴘᴜɴᴋ
+<br>➳ ᴘᴏsᴛᴀʟ
+<br>➳ ᴅᴇᴠɪʟ ᴍᴀʏ ᴄʀʏ
+<br>➳ ʟᴇꜰᴛ 4 ᴅᴇᴀᴅ
+<br>➳ sᴜᴘᴇʀɴᴀᴛᴜʀᴀʟ
+<br>➳ ᴅᴇᴀᴛʜ sᴛʀᴀɴᴅɪɴɢ
+<br>ɪᴛᴄ
+</details>
+
+<details>
+  <summary><strong> $\color{231a51}{\texttt{kins}}$ </strong></summary>
+
+   <p align="center">
+  <img width="550"  alt="IMG_3816" src="https://github.com/user-attachments/assets/ac3c4d9a-3c76-4241-9218-50104ae809b4" />
+   </p>
+
+  </details>
+
