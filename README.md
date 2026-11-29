@@ -16,11 +16,11 @@
   <tr>
     <th> 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=25&pause=1000&color=231A51&center=true&width=375&lines=%E1%B4%80%CA%99%E1%B4%8F%E1%B4%9C%E1%B4%9B+%E1%B4%8D%E1%B4%87" alt="Typing SVG" /></a>
-<br> ┈───╼⊳⊰ 𖤍 ⊱⊲╾───┈┈
+<br> ┈┈───╾⊲⊱ 𖤍 ⊱⊲╾───┈┈
 <br>
 <br> ᴇɴɢ/ʀᴜs⠀⠀•⠀⠀ɪsᴛᴘ⠀⠀•⠀⠀19
 <br>
-<br> ┈───╼⊳⊰ 𖤍 ⊱⊲╾───┈┈
+<br> ┈┈───╾⊲⊱ 𖤍 ⊱⊲╾───┈┈
 <br>
 <br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ɪ ᴅᴏɴ’ᴛ ᴛᴀʟᴋ ᴍᴜᴄʜ ◎}}$
 <br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴀꜰᴋ ᴀʟᴍᴏsᴛ ᴀʟʟ ᴛʜᴇ ᴛɪᴍᴇ.}}$  
