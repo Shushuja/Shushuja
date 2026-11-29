@@ -8,7 +8,7 @@
 
 <br>
 <p align="center"> 
-<img style="width: px width="1200" alt="IMG_3812" src="https://github.com/user-attachments/assets/15ba69f7-94e8-46ed-9335-1679b6d1b61f" />
+<img style="width: px width="1200" height="250" alt="IMG_3812" src="https://github.com/user-attachments/assets/15ba69f7-94e8-46ed-9335-1679b6d1b61f" />
 </p>
 <br>
 <br> 
