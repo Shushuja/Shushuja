@@ -4,14 +4,14 @@
 </p>
 
 <img  alt="IMG_3807" src="https://github.com/user-attachments/assets/d79f5710-6155-4696-a000-0035f0e1a70e" width="210" align="left"/>
+
 <p align="left">
-<img alt="fffff" src="https://github.com/user-attachments/assets/b1aaa36f-2b54-489e-b0f1-457086878c3d"  width="550" align="right"/>
+<img alt="fffff" src="https://github.com/user-attachments/assets/b1aaa36f-2b54-489e-b0f1-457086878c3d"  width="520" align="right"/>
 
 <br>
-<p align="center"> 
-<img style="width: px width="1200" height="250" alt="IMG_3812" src="https://github.com/user-attachments/assets/15ba69f7-94e8-46ed-9335-1679b6d1b61f" />
-</p>
-<br>
+<img width="450" alt="IMG_3832" src="https://github.com/user-attachments/assets/ce1d8f6a-1412-4ece-925f-5e70fe32b255" />
+
+
 <br> 
 <table align="left">
   <tr>
