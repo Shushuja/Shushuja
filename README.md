@@ -45,11 +45,11 @@
 
 <details>
 
-  <summary><strong>  $\color{231a51}{\texttt{dni}}$ </strong></summary> 
+  <summary><strong>  $\color{231A51}{\texttt{dni}}$ </strong></summary> 
 
   <br>
 
-<a > ➳ ᴘᴇᴏᴘʟᴇ (ɴᴏᴛ ᴍʏ ꜰʀɪᴇɴᴅs) ᴡʜᴏ ᴍᴀᴋᴇ ɴᴀsᴛʏ/ʟᴇᴡᴅ ᴊᴏᴋᴇs ᴡɪᴛʜ ᴍᴇ;
+<a > ➳ ᴘᴇᴏᴘʟᴇ (ɴᴏᴛ ᴍʏ ꜰʀɪᴇɴᴅs) ᴡʜᴏ ᴍᴀᴋᴇ ɴᴀsᴛʏ/ʟᴇᴡᴅ ᴊᴏᴋᴇs;
 <br>➳ ʀᴀᴄɪsᴛs
 <br>➳ ʜᴏᴍᴏʜᴏʙᴇs
 <br>➳ sᴇxɪsᴛs
