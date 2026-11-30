@@ -89,4 +89,16 @@
    </p>
 
   </details>
+  
+<p align="right">
+<a href="https://t.me/@shushujaja">
+<img width="80" alt="IMG_3811" src="https://github.com/user-attachments/assets/e5122532-fdc8-4247-9c4e-b1339add93f3" />
+</a>
+
+<a href="https://steamcommunity.com/profiles/76561198725651795/">
+<img width="80" alt="IMG_3830" src="https://github.com/user-attachments/assets/0835dbfa-f40a-4633-baaf-02275cfe767f" />
+</a>
+
+<img width="80" alt="IMG_3809" src="https://github.com/user-attachments/assets/9bfc4bf3-37b2-45f2-b8c4-cdeee647a3f8" />
+ </p>
 
