@@ -99,6 +99,8 @@
 <img width="80" alt="IMG_3830" src="https://github.com/user-attachments/assets/0835dbfa-f40a-4633-baaf-02275cfe767f" />
 </a>
 
+<a href="https://discord.gg/QVSyxjTN">
 <img width="80" alt="IMG_3809" src="https://github.com/user-attachments/assets/9bfc4bf3-37b2-45f2-b8c4-cdeee647a3f8" />
- </p>
+</a>
+</p>
 
