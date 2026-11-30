@@ -46,6 +46,9 @@
 </p>
 <br>
 
+<img alt="IMG_3832" src="https://github.com/user-attachments/assets/6211a312-b7e7-481f-8ba5-799ba0f86655" width="250" align="left"/>
+
+
 <details>
 
   <summary><strong>  $\color{21359B}{\texttt{dni}}$ </strong></summary> 
