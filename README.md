@@ -30,7 +30,7 @@
 <br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ɪ ᴅᴏɴ’ᴛ ᴛᴀʟᴋ ᴍᴜᴄʜ ◎}}$
 <br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴀꜰᴋ ᴀʟᴍᴏsᴛ ᴀʟʟ ᴛʜᴇ ᴛɪᴍᴇ.}}$  
 <br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴡ2ɪ ɪꜰ ɪ ᴅᴏɴ'ᴛ ᴀɴsᴡᴇʀ}}$
-<br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴏᴜᴛʟᴀsᴛ ᴛʀɪᴀʟs/ᴍᴀʀᴠᴇʟ ʀɪᴠᴀʟs}}$
+<br> <strong style="color: #834E74;">$\color{231a51}{\textsf{ᴏᴜᴛʟᴀsᴛ ᴛʀɪᴀʟs/ᴍᴀʀᴠᴇʟ ʀɪᴠᴀʟs/ᴅᴇᴀᴅʟᴏᴄᴋ}}$
 <br>
 <br> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=900&size=17&pause=1000&color=231A51&center=true&width=375&lines=+16%2B" alt="Typing SVG" /></a>
 </td>
